@@ -1,1 +1,1 @@
-export const API_BASE_URL = 'https://petite-delice-backend.onrender.com/api';
+export const API_BASE_URL = https://petite-delice-backend.onrender.com/;

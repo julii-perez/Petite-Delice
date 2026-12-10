@@ -1,0 +1,1 @@
+import{r as i}from"./chunk-OYG22MWT.js";var o=class e{transform(r){if(!r||r<=0)return"0 min";if(r<60)return`${r} min`;let n=Math.floor(r/60),t=r%60;return t>0?`${n} h ${t} min`:`${n} h`}static{this.\u0275fac=function(n){return new(n||e)}}static{this.\u0275pipe=i({name:"duration",type:e,pure:!0,standalone:!0})}};export{o as a};

@@ -1,0 +1,305 @@
+:root {
+  /* Paleta Soft Pastel Modern */
+  --pd-cream: #FDF8F5;
+  --pd-warm-white: #FFFDFB;
+  --pd-beige: #F3EAE3;
+  --pd-beige-dark: #E6D9CF;
+  --pd-pastel-pink: #F8DDE4;
+  --pd-pastel-pink-soft: #FDF1F4;
+  --pd-dusty-rose: #C98A99;
+  --pd-dusty-rose-hover: #B57484;
+  --pd-lavender: #E8E1F5;
+  --pd-lavender-deep: #8D7CB3;
+  --pd-brown-900: #422F2B;
+  --pd-brown-700: #6E5650;
+  --pd-brown-500: #9C837C;
+  --pd-brown-300: #D8C7C0;
+
+  /* Estados */
+  --pd-success-bg: #EBF5EE;
+  --pd-success-text: #2F6B48;
+  --pd-error-bg: #FDECEC;
+  --pd-error-text: #A83844;
+  --pd-warning-bg: #FDF4E3;
+  --pd-warning-text: #946218;
+  --pd-info-bg: #EFEBF8;
+  --pd-info-text: #5E4B8B;
+
+  /* Tipografía */
+  --pd-font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --pd-font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Radios y sombras */
+  --pd-radius-sm: 10px;
+  --pd-radius-md: 16px;
+  --pd-radius-lg: 24px;
+  --pd-radius-pill: 9999px;
+  --pd-shadow-xs: 0 2px 8px rgba(66, 47, 43, 0.04);
+  --pd-shadow-sm: 0 6px 20px rgba(66, 47, 43, 0.06);
+  --pd-shadow-md: 0 12px 32px rgba(66, 47, 43, 0.08);
+  --pd-shadow-rose: 0 8px 24px rgba(201, 138, 153, 0.25);
+
+  --pd-transition: all 0.22s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--pd-cream);
+  color: var(--pd-brown-900);
+  font-family: var(--pd-font-sans);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--pd-font-display);
+  color: var(--pd-brown-900);
+  margin-top: 0;
+  letter-spacing: -0.01em;
+}
+
+a {
+  color: var(--pd-dusty-rose-hover);
+  text-decoration: none;
+  transition: var(--pd-transition);
+}
+
+a:hover {
+  color: var(--pd-brown-900);
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+}
+
+/* Utilidades globales de tarjetas y botones */
+.pd-card {
+  background: var(--pd-warm-white);
+  border: 1px solid rgba(216, 199, 192, 0.45);
+  border-radius: var(--pd-radius-md);
+  box-shadow: var(--pd-shadow-sm);
+  transition: var(--pd-transition);
+}
+
+.pd-card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--pd-shadow-md);
+}
+
+.pd-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--pd-radius-pill);
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: var(--pd-transition);
+  line-height: 1.2;
+}
+
+.pd-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.pd-btn-primary {
+  background: var(--pd-dusty-rose);
+  color: #fff;
+  box-shadow: var(--pd-shadow-rose);
+}
+
+.pd-btn-primary:hover:not(:disabled) {
+  background: var(--pd-dusty-rose-hover);
+  transform: translateY(-1px);
+}
+
+.pd-btn-secondary {
+  background: var(--pd-beige);
+  color: var(--pd-brown-900);
+  border-color: var(--pd-beige-dark);
+}
+
+.pd-btn-secondary:hover:not(:disabled) {
+  background: var(--pd-pastel-pink-soft);
+  border-color: var(--pd-pastel-pink);
+}
+
+.pd-btn-lavender {
+  background: var(--pd-lavender);
+  color: var(--pd-info-text);
+}
+
+.pd-btn-lavender:hover:not(:disabled) {
+  background: #DCD2F0;
+}
+
+.pd-btn-danger {
+  background: var(--pd-error-bg);
+  color: var(--pd-error-text);
+  border-color: rgba(168, 56, 68, 0.2);
+}
+
+.pd-btn-danger:hover:not(:disabled) {
+  background: #FAD8D8;
+}
+
+.pd-btn-ghost {
+  background: transparent;
+  color: var(--pd-brown-700);
+}
+
+.pd-btn-ghost:hover:not(:disabled) {
+  background: var(--pd-beige);
+  color: var(--pd-brown-900);
+}
+
+.pd-btn-sm {
+  padding: 0.42rem 0.9rem;
+  font-size: 0.82rem;
+}
+
+/* Formularios */
+.pd-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 1rem;
+}
+
+.pd-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--pd-brown-700);
+}
+
+.pd-input, .pd-select, .pd-textarea {
+  width: 100%;
+  padding: 0.7rem 0.95rem;
+  border-radius: var(--pd-radius-sm);
+  border: 1px solid var(--pd-brown-300);
+  background: var(--pd-warm-white);
+  color: var(--pd-brown-900);
+  font-size: 0.92rem;
+  transition: var(--pd-transition);
+  outline: none;
+}
+
+.pd-input:focus, .pd-select:focus, .pd-textarea:focus {
+  border-color: var(--pd-dusty-rose);
+  box-shadow: 0 0 0 3px rgba(201, 138, 153, 0.18);
+}
+
+.pd-input.invalid, .pd-select.invalid, .pd-textarea.invalid {
+  border-color: var(--pd-error-text);
+}
+
+.pd-error-msg {
+  font-size: 0.78rem;
+  color: var(--pd-error-text);
+  margin-top: 0.15rem;
+}
+
+.pd-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.24rem 0.7rem;
+  border-radius: var(--pd-radius-pill);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.pd-badge-pink {
+  background: var(--pd-pastel-pink-soft);
+  color: var(--pd-dusty-rose-hover);
+}
+
+.pd-badge-lavender {
+  background: var(--pd-lavender);
+  color: var(--pd-info-text);
+}
+
+.pd-badge-beige {
+  background: var(--pd-beige);
+  color: var(--pd-brown-700);
+}
+
+.pd-badge-success {
+  background: var(--pd-success-bg);
+  color: var(--pd-success-text);
+}
+
+.pd-alert {
+  padding: 0.85rem 1.1rem;
+  border-radius: var(--pd-radius-sm);
+  font-size: 0.88rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+}
+
+.pd-alert-info {
+  background: var(--pd-info-bg);
+  color: var(--pd-info-text);
+  border: 1px solid rgba(141, 124, 179, 0.25);
+}
+
+.pd-alert-warning {
+  background: var(--pd-warning-bg);
+  color: var(--pd-warning-text);
+  border: 1px solid rgba(148, 98, 24, 0.2);
+}
+
+.pd-alert-error {
+  background: var(--pd-error-bg);
+  color: var(--pd-error-text);
+  border: 1px solid rgba(168, 56, 68, 0.2);
+}
+
+.pd-alert-success {
+  background: var(--pd-success-bg);
+  color: var(--pd-success-text);
+  border: 1px solid rgba(47, 107, 72, 0.2);
+}
+
+/* Animación sutil de entrada */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.pd-animate-in {
+  animation: fadeSlideUp 0.3s ease-out forwards;
+}
+
+/* Scrollbar delicado */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--pd-cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--pd-brown-300);
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--pd-dusty-rose);
+}

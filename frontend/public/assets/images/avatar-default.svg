@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <defs>
+    <linearGradient id="g_avatar-default.svg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8DDE4"/>
+      <stop offset="100%" stop-color="#E8E1F5"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="280" rx="20" fill="url(#g_avatar-default.svg)"/>
+  <circle cx="330" cy="55" r="42" fill="#FFFDFB" opacity="0.55"/>
+  <circle cx="65" cy="225" r="55" fill="#FFFDFB" opacity="0.45"/>
+  <ellipse cx="200" cy="195" rx="95" ry="18" fill="#422F2B" opacity="0.08"/>
+  <path d="M160 115 A40 40 0 1 0 240 115 A40 40 0 1 0 160 115 Z" fill="#FFFDFB" stroke="#C98A99" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="200" cy="110" r="9" fill="#C98A99" opacity="0.85"/>
+  <circle cx="178" cy="122" r="5" fill="#C98A99" opacity="0.65"/>
+  <circle cx="224" cy="122" r="5" fill="#C98A99" opacity="0.65"/>
+  <text x="200" y="232" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="600" fill="#422F2B">Chef</text>
+  <text x="200" y="254" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#6E5650" letter-spacing="1.5">PETITE DÉLICE</text>
+</svg>

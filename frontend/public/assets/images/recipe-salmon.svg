@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <defs>
+    <linearGradient id="g_recipe-salmon.svg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDF1F4"/>
+      <stop offset="100%" stop-color="#EBF5EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="280" rx="20" fill="url(#g_recipe-salmon.svg)"/>
+  <circle cx="330" cy="55" r="42" fill="#F0A899" opacity="0.55"/>
+  <circle cx="65" cy="225" r="55" fill="#F0A899" opacity="0.45"/>
+  <ellipse cx="200" cy="195" rx="95" ry="18" fill="#422F2B" opacity="0.08"/>
+  <path d="M125 150 Q200 110 275 150 Q200 190 125 150 Z" fill="#F0A899" stroke="#C98A99" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="200" cy="110" r="9" fill="#C98A99" opacity="0.85"/>
+  <circle cx="178" cy="122" r="5" fill="#C98A99" opacity="0.65"/>
+  <circle cx="224" cy="122" r="5" fill="#C98A99" opacity="0.65"/>
+  <text x="200" y="232" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="600" fill="#422F2B">Almuerzo</text>
+  <text x="200" y="254" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#6E5650" letter-spacing="1.5">SALMÓN GLASEADO</text>
+</svg>
